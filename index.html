@@ -3,26 +3,156 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Animierte Sterne</title>
+    <title>ELEKTROGOWK – Projekte</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <canvas id="animationCanvas"></canvas>
-    <header>
-        <h1 style="color: rgb(0, 0, 0); font-family: Arial, Helvetica, sans-serif; font-size: 40px;">ELEKTROGOWK</h1>
+    <div class="bg-glow"></div>
+    <div class="bg-grid"></div>
+    <header class="site-header">
+        <div class="logo">ELEKTROGOWK</div>
+        <nav class="main-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
     </header>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About me</a>
-        <a href="services.html">Projects</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+
     <main>
-    
+        <section class="hero reveal" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">Musik · Programmierung · Experimente</p>
+                <h1>Moderne Projekte mit Klang & Code</h1>
+                <p class="lede">Ich produziere elektronische Tracks, entwickle interaktive Tools und verbinde Sound-Design mit smarter Software. Entdecke die neuesten Ideen, Prototypen und Releases.</p>
+                <div class="hero-actions">
+                    <a class="button primary" href="services.html">Projekte ansehen</a>
+                    <a class="button ghost" href="contact.html">Kontakt aufnehmen</a>
+                </div>
+                <div class="stats">
+                    <div>
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Tracks & Remixes</span>
+                    </div>
+                    <div>
+                        <span class="stat-number">8</span>
+                        <span class="stat-label">Code-Releases</span>
+                    </div>
+                    <div>
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Ideen im Flow</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-panel">
+                <div class="badge">Neu</div>
+                <h2>Featured Drop</h2>
+                <p>"Neon Pulse" – ein Synthwave-Mini-Album mit generativen Arpeggios und modularen Drums. Komplett produziert, gemastert & visualisiert.</p>
+                <ul class="tag-list">
+                    <li>Analog Synths</li>
+                    <li>Modular FX</li>
+                    <li>AI-Visuals</li>
+                </ul>
+                <a class="panel-link" href="about.html">Mehr erfahren →</a>
+            </div>
+        </section>
+
+        <section class="projects reveal" id="projects">
+            <div class="section-header">
+                <p class="eyebrow">Highlights</p>
+                <h2>Ausgewählte Projekte</h2>
+                <p class="section-lede">Von Club-tauglichen Beats bis zu interaktiven Apps – jedes Projekt kombiniert Ästhetik, Technik und ein klares Konzept.</p>
+            </div>
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="pill">Musik</div>
+                    <h3>Midnight Lines</h3>
+                    <p>Deep-House EP mit organischen Texturen, granularen Vocal-Chops und einem analogen Bassfundament.</p>
+                    <ul>
+                        <li>Mixing & Mastering in Ableton</li>
+                        <li>Juno-Style Synth Leads</li>
+                        <li>Artwork in Cinema 4D</li>
+                    </ul>
+                    <a class="panel-link" href="services.html">Zum Release →</a>
+                </article>
+                <article class="project-card">
+                    <div class="pill blue">Code</div>
+                    <h3>PulseKit</h3>
+                    <p>Eine Web-App, die generative Drum-Patterns baut und direkt mit DAWs synchronisiert werden kann.</p>
+                    <ul>
+                        <li>React + WebAudio API</li>
+                        <li>MIDI & Ableton Link Support</li>
+                        <li>Live-Performance Mode</li>
+                    </ul>
+                    <a class="panel-link" href="services.html">Demo öffnen →</a>
+                </article>
+                <article class="project-card">
+                    <div class="pill purple">Hybrid</div>
+                    <h3>Code & Chords</h3>
+                    <p>Live-Set, das Code-Visuals auf Projektionen mapped und Sound in Echtzeit moduliert.</p>
+                    <ul>
+                        <li>TouchDesigner + GLSL Shader</li>
+                        <li>OSC-Bridges für Synths</li>
+                        <li>Audio-reactive Visuals</li>
+                    </ul>
+                    <a class="panel-link" href="services.html">Performance buchen →</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="timeline reveal" id="flow">
+            <div class="section-header">
+                <p class="eyebrow">Workflow</p>
+                <h2>Wie Klang & Code zusammenfinden</h2>
+                <p class="section-lede">Ein klarer Prozess sorgt dafür, dass jede Idee schnell greifbar wird – von der Skizze bis zum fertigen Release.</p>
+            </div>
+            <div class="timeline-steps">
+                <div class="step">
+                    <span class="step-number">01</span>
+                    <div>
+                        <h3>Konzept & Mood</h3>
+                        <p>Sound-Referenzen, Tech-Stacks und visuelle Stile werden definiert, um das Zielbild zu schärfen.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <span class="step-number">02</span>
+                    <div>
+                        <h3>Build & Iterate</h3>
+                        <p>Beats, Synth-Patches und Prototypen entstehen parallel. Feedback-Schleifen halten alles im Flow.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <span class="step-number">03</span>
+                    <div>
+                        <h3>Release & Support</h3>
+                        <p>Mastering, Deployment und Performances – inklusive Updates, wenn neue Ideen auftauchen.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta reveal" id="contact">
+            <div>
+                <p class="eyebrow">Lass uns starten</p>
+                <h2>Bereit für das nächste Projekt?</h2>
+                <p class="lede">Ob Club-Track, Tooling oder Live-Visuals – schreib mir deine Idee. Wir bauen etwas, das hängen bleibt.</p>
+            </div>
+            <a class="button primary" href="contact.html">Kontakt</a>
+        </section>
     </main>
-    <footer>
-        <p>&copy; 2024 Meine Webseite</p>
+
+    <footer class="site-footer">
+        <p>&copy; 2024 ELEKTROGOWK – Musik & Programmierung</p>
+        <div class="socials">
+            <a href="https://soundcloud.com" target="_blank" rel="noopener">SoundCloud</a>
+            <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+            <a href="mailto:contact@example.com">Mail</a>
+        </div>
     </footer>
+
     <script src="js/script.js"></script>
 </body>
 </html>
